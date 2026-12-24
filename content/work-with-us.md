@@ -22,9 +22,11 @@ support_ways:
     text: "Connect with us if you are located near an active local deployment, or work with us to bring a project to a new place."
   - title: "Fund Our Work"
     text: "Fuel our platform development, rapid prototyping, and solution deployments where they are needed most."
-    link:
-      param: "opencollective"
-      label: "Donate on Open Collective"
+    links:
+      - param: "opencollective"
+        label: "Donate on Open Collective"
+      - url: "https://causes.benevity.org/causes/756-CHE411338712"
+        label: "Find us on Benevity"
 
 partners:
   - name: "AID India"
