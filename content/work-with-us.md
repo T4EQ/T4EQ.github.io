@@ -1,14 +1,16 @@
 ---
-title: "Partners"
-layout: "partners"
+title: "Work with us"
+layout: "work-with-us"
+aliases:
+  # So that any old links still work.
+  - /partners/
+  
 hero_title: "Work with Us!"
 hero_text: "We collaborate with NGOs, local organisations and companies that share our conviction that technology should serve everyone."
 hero_image: "/images/backgrounds/partners_hero.jpg"
 
 support_text: |
   We are building an open tech platform to drive sustainable social impact. Whether you want to share your expertise, help us scale existing initiatives, or contribute financially, your support strengthens our initiative. There are several ways to get involved.
-  
-
 
 support_ways_title: "Ways to Support Us"
 support_ways:

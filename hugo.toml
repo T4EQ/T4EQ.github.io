@@ -34,8 +34,8 @@ title = "T4EQ — Tech for Equality"
     url = "/team/"
     weight = 5
   [[menu.main]]
-    name = "Partners"
-    url = "/partners/"
+    name = "Work with us"
+    url = "/work-with-us/"
     weight = 6
   [[menu.main]]
     name = "Contact"
