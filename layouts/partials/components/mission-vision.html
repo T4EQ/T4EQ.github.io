@@ -1,6 +1,6 @@
 {{- /* Mission/Vision band: paired cards.
        Params: background, title, level, intro,
-               cards (slice of {title,text}) */ -}}
+               cards (slice of {title,text,link}) */ -}}
 <section class="c-band {{ .background | default "c-band--purple" }}{{ with .class }} {{ . }}{{ end }}"{{ with .id }} id="{{ . }}"{{ end }}>
   {{ partial "components/_band-header.html" (dict "title" .title "level" .level "titleClass" .titleClass) }}
   <div class="container">
@@ -11,6 +11,7 @@
         <div class="c-mv__card">
           <h3 class="c-mv__card-title">{{ .title }}</h3>
           <p class="c-mv__card-text">{{ .text }}</p>
+          {{ with .link }}{{ partial "components/button.html" (dict "url" (index site.Params .param) "label" .label) }}{{ end }}
         </div>
         {{ end }}
       </div>

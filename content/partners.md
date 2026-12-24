@@ -20,7 +20,9 @@ support_ways:
     text: "Connect with us if you are located near an active local deployment, or work with us to bring a project to a new place."
   - title: "Fund Our Work"
     text: "Fuel our platform development, rapid prototyping, and solution deployments where they are needed most."
-
+    link:
+      param: "opencollective"
+      label: "Donate on Open Collective"
 
 partners:
   - name: "AID India"
