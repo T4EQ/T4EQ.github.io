@@ -105,7 +105,7 @@ And we can't wait to see what 2027 brings!
 
 ---
 
-*If what we do resonates with you, consider [supporting us](https://t4eq.org/partners/) by 
+*If what we do resonates with you, consider [supporting us](https://t4eq.org/work-with-us/) by 
 contributing your tech skills, backing a [project](/projects) close to your heart, or 
 [supporting our wider mission](https://opencollective.com/t4eq-tech-for-equality).*
 

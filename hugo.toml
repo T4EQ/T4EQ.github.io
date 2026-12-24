@@ -10,6 +10,7 @@ title = "T4EQ — Tech for Equality"
   github = "https://github.com/t4eq"
   instagram = "https://www.instagram.com/t4eq_org"
   issoURL = "https://isso.t4eq.org"
+  opencollective = "https://opencollective.com/t4eq-tech-for-equality"
 
 [menu]
   [[menu.main]]
@@ -33,8 +34,8 @@ title = "T4EQ — Tech for Equality"
     url = "/team/"
     weight = 5
   [[menu.main]]
-    name = "Partners"
-    url = "/partners/"
+    name = "Work with us"
+    url = "/work-with-us/"
     weight = 6
   [[menu.main]]
     name = "Contact"

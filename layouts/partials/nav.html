@@ -15,6 +15,7 @@
       <li class="nav-item"><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
       {{ end }}
       {{ end }}
+      <li class="nav-item"><a href="{{ site.Params.opencollective }}" target="_blank" rel="noopener">Donate<span class="c-arrow" aria-hidden="true">→</span></a></li>
     </ul>
 
     <a href="/" class="nav-logo" aria-label="{{ .Site.Title }} home">

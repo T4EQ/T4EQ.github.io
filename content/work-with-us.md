@@ -1,14 +1,16 @@
 ---
-title: "Partners"
-layout: "partners"
+title: "Work with us"
+layout: "work-with-us"
+aliases:
+  # So that any old links still work.
+  - /partners/
+  
 hero_title: "Work with Us!"
 hero_text: "We collaborate with NGOs, local organisations and companies that share our conviction that technology should serve everyone."
 hero_image: "/images/backgrounds/partners_hero.jpg"
 
 support_text: |
   We are building an open tech platform to drive sustainable social impact. Whether you want to share your expertise, help us scale existing initiatives, or contribute financially, your support strengthens our initiative. There are several ways to get involved.
-  
-
 
 support_ways_title: "Ways to Support Us"
 support_ways:
@@ -20,7 +22,11 @@ support_ways:
     text: "Connect with us if you are located near an active local deployment, or work with us to bring a project to a new place."
   - title: "Fund Our Work"
     text: "Fuel our platform development, rapid prototyping, and solution deployments where they are needed most."
-
+    links:
+      - param: "opencollective"
+        label: "Donate on Open Collective"
+      - url: "https://causes.benevity.org/causes/756-CHE411338712"
+        label: "Find us on Benevity"
 
 partners:
   - name: "AID India"
